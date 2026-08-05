@@ -1,0 +1,546 @@
+[
+  {
+    "id": "mkp-001",
+    "title": "1952 Topps Mickey Mantle Rookie Card PSA 7",
+    "category": "Sports Cards",
+    "condition": "Near Mint",
+    "price": 185000,
+    "seller": "CardKing42",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CardKing42",
+    "listedAt": "2025-07-15T10:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1612404819070-b32ba98e4e44?w=800&q=80",
+      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80"
+    ],
+    "description": "Iconic 1952 Topps Mickey Mantle #311 graded PSA 7 NM. One of the most sought-after baseball cards in history. Crisp corners, vibrant color, and strong eye appeal. Certificate of authenticity included.",
+    "tags": ["baseball", "vintage", "rookie", "mantle", "topps", "1952"],
+    "isFeatured": true
+  },
+  {
+    "id": "mkp-002",
+    "title": "Charizard 1st Edition Base Set Holo PSA 9",
+    "category": "Pokémon",
+    "condition": "Near Mint",
+    "price": 32000,
+    "seller": "PokéCollect",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=PokéCollect",
+    "listedAt": "2025-07-28T14:30:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1602478816535-7e2a0e89ddb0?w=800&q=80",
+      "https://images.unsplash.com/photo-1623820919239-0d0ff10797a1?w=800&q=80"
+    ],
+    "description": "The holy grail of Pokémon cards. First Edition Base Set Charizard #4 graded PSA 9 Mint. Perfect centering, flawless holofoil, and sharp corners. This is an investment-grade specimen.",
+    "tags": ["pokemon", "charizard", "first edition", "holo", "base set"],
+    "isFeatured": true
+  },
+  {
+    "id": "mkp-003",
+    "title": "Action Comics #1 (1938) Facsimile Edition",
+    "category": "Comics",
+    "condition": "Mint",
+    "price": 149,
+    "seller": "ComicVault",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ComicVault",
+    "listedAt": "2025-08-01T09:15:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=800&q=80",
+      "https://images.unsplash.com/photo-1534445867742-43195f401b6c?w=800&q=80"
+    ],
+    "description": "High-quality facsimile of the most valuable comic book ever printed — the first appearance of Superman. Printed on period-appropriate paper stock with era-accurate coloring. A must-own for any serious collector.",
+    "tags": ["superman", "dc", "action comics", "golden age", "facsimile"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-004",
+    "title": "1909-11 T206 Honus Wagner SGC 1",
+    "category": "Sports Cards",
+    "condition": "Poor",
+    "price": 890000,
+    "seller": "VintageCardHouse",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=VintageCardHouse",
+    "listedAt": "2025-06-10T11:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80",
+      "https://images.unsplash.com/photo-1592650862950-dc37a63a8eeb?w=800&q=80"
+    ],
+    "description": "The rarest and most coveted baseball card in existence. Authenticated SGC 1 grade. One of fewer than 200 known examples. Tobacco-era printing with characteristic color and texture.",
+    "tags": ["baseball", "t206", "wagner", "tobacco card", "graded"],
+    "isFeatured": true
+  },
+  {
+    "id": "mkp-005",
+    "title": "Elvis Presley Self-Titled Debut LP (1956)",
+    "category": "Vinyl Records",
+    "condition": "Good",
+    "price": 1200,
+    "seller": "VinylVault",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=VinylVault",
+    "listedAt": "2025-07-20T16:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=800&q=80",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80"
+    ],
+    "description": "Original first pressing of Elvis Presley's debut album on RCA Victor LPM-1254 in mono. The album that launched a musical revolution. Light surface marks consistent with age, plays VG+.",
+    "tags": ["elvis", "rock and roll", "rca", "1956", "debut", "first pressing"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-006",
+    "title": "1955 Double Die Penny Lincoln Cent",
+    "category": "Coins",
+    "condition": "Excellent",
+    "price": 1850,
+    "seller": "CoinMasterPro",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CoinMasterPro",
+    "listedAt": "2025-07-05T13:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1604263439201-171fb8c0a9b6?w=800&q=80",
+      "https://images.unsplash.com/photo-1626266061368-46a8f578ddd6?w=800&q=80"
+    ],
+    "description": "The 1955 Doubled Die Lincoln Cent is one of the most famous error coins in U.S. history. Clear doubling visible on the date and lettering to the naked eye. PCGS MS-63 Red.",
+    "tags": ["lincoln", "penny", "1955", "doubled die", "error coin", "pcgs"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-007",
+    "title": "Original Star Wars 1977 Movie Poster (One Sheet)",
+    "category": "Memorabilia",
+    "condition": "Good",
+    "price": 4500,
+    "seller": "FilmRelic",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=FilmRelic",
+    "listedAt": "2025-07-12T10:30:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=800&q=80",
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&q=80"
+    ],
+    "description": "Original Style A one-sheet movie poster for Star Wars Episode IV: A New Hope (1977). Tom Jung artwork, first domestic release. Fold lines present, minor edge wear, colors vibrant.",
+    "tags": ["star wars", "movie poster", "1977", "george lucas", "film memorabilia"],
+    "isFeatured": true
+  },
+  {
+    "id": "mkp-008",
+    "title": "Amazing Fantasy #15 CGC 4.0 (1st Spider-Man)",
+    "category": "Comics",
+    "condition": "Good",
+    "price": 24000,
+    "seller": "ComicVault",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ComicVault",
+    "listedAt": "2025-06-25T12:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?w=800&q=80",
+      "https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?w=800&q=80"
+    ],
+    "description": "The first appearance of Spider-Man, one of the most iconic comics in history. CGC graded 4.0 with cream to off-white pages. A rare opportunity to own a cornerstone of the Marvel universe.",
+    "tags": ["spider-man", "marvel", "amazing fantasy", "key issue", "cgc"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-009",
+    "title": "Meiji Era Japanese Stamp Collection (1871-1900)",
+    "category": "Stamps",
+    "condition": "Excellent",
+    "price": 3200,
+    "seller": "GlobalPhilatelist",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=GlobalPhilatelist",
+    "listedAt": "2025-07-18T09:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=800&q=80",
+      "https://images.unsplash.com/photo-1616400619175-5beda3a17896?w=800&q=80"
+    ],
+    "description": "Rare collection of 48 Meiji-era Japanese stamps spanning 1871-1900. Includes the first Japanese stamps (Dragon stamps) with original gum. Album provided. Perfect for Japanese philately specialists.",
+    "tags": ["japan", "meiji", "stamps", "philately", "19th century", "dragon stamps"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-010",
+    "title": "G.I. Joe Snake Eyes Original 1982 (MOC)",
+    "category": "Action Figures",
+    "condition": "Near Mint",
+    "price": 2800,
+    "seller": "VintageToyMaster",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=VintageToyMaster",
+    "listedAt": "2025-07-08T15:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "https://images.unsplash.com/photo-1541562232579-512a21360020?w=800&q=80"
+    ],
+    "description": "Original 1982 Hasbro G.I. Joe Snake Eyes action figure still on card (MOC). Card back shows file card intact. Bubble has minor yellowing, figure inside pristine. The rarest original Joe figure.",
+    "tags": ["gi joe", "snake eyes", "hasbro", "1982", "moc", "action figure"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-011",
+    "title": "The Beatles 'White Album' UK First Pressing",
+    "category": "Vinyl Records",
+    "condition": "Near Mint",
+    "price": 3400,
+    "seller": "VinylVault",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=VinylVault",
+    "listedAt": "2025-07-22T11:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80",
+      "https://images.unsplash.com/photo-1501612780327-45045538702b?w=800&q=80"
+    ],
+    "description": "UK first pressing of The Beatles White Album (PMC 7067/7068) with matching low serial number (#0067429). Complete with all original inserts, portrait photos, and poster. Graded VG++.",
+    "tags": ["beatles", "white album", "apple records", "1968", "first pressing", "uk"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-012",
+    "title": "1907 Saint-Gaudens Double Eagle MS-65",
+    "category": "Coins",
+    "condition": "Mint",
+    "price": 28500,
+    "seller": "CoinMasterPro",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CoinMasterPro",
+    "listedAt": "2025-06-30T14:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=800&q=80",
+      "https://images.unsplash.com/photo-1617792009551-92b0c30c38a8?w=800&q=80"
+    ],
+    "description": "The pinnacle of American coinage. 1907 Saint-Gaudens High Relief Double Eagle graded PCGS MS-65. Stunning sculptural relief with no post-mint marks. Considered by many to be the most beautiful US coin ever minted.",
+    "tags": ["gold coin", "saint-gaudens", "double eagle", "1907", "pcgs", "ms65"],
+    "isFeatured": true
+  },
+  {
+    "id": "mkp-013",
+    "title": "2003-04 LeBron James Topps Chrome RC PSA 10",
+    "category": "Sports Cards",
+    "condition": "Mint",
+    "price": 12500,
+    "seller": "CardKing42",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CardKing42",
+    "listedAt": "2025-07-30T16:30:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1546519638405-a2eeac0ad23d?w=800&q=80",
+      "https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?w=800&q=80"
+    ],
+    "description": "2003-04 Topps Chrome LeBron James Rookie Card #111 graded PSA 10 Gem Mint. The defining modern basketball rookie card. Perfect centering, no surface marks. One of the most iconic cards of the modern era.",
+    "tags": ["lebron", "basketball", "topps chrome", "rookie", "2003", "nba"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-014",
+    "title": "Vintage Monopoly 1935 Parker Brothers First Edition",
+    "category": "Vintage Games",
+    "condition": "Fair",
+    "price": 890,
+    "seller": "GameTimeAntiques",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=GameTimeAntiques",
+    "listedAt": "2025-07-03T10:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=800&q=80",
+      "https://images.unsplash.com/photo-1517939170-9a501e44e3ec?w=800&q=80"
+    ],
+    "description": "1935 Parker Brothers first commercial edition Monopoly. Complete set with original wooden houses, metal tokens, and deed cards. Box shows significant wear, contents remarkably complete. A true antique game.",
+    "tags": ["monopoly", "parker brothers", "1935", "board game", "antique", "complete set"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-015",
+    "title": "Pikachu Illustrator Promo Card PSA 7",
+    "category": "Pokémon",
+    "condition": "Near Mint",
+    "price": 175000,
+    "seller": "PokéCollect",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=PokéCollect",
+    "listedAt": "2025-05-15T09:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1560419450-2d3b3e3bfaeb?w=800&q=80",
+      "https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?w=800&q=80"
+    ],
+    "description": "The rarest Pokémon card ever produced. Pikachu Illustrator awarded to winners of the 1997-1998 CoroCoro comic illustration contest. Only around 39 copies confirmed to exist. PSA 7 NM.",
+    "tags": ["pokemon", "pikachu illustrator", "promo", "1997", "rare", "graded"],
+    "isFeatured": true
+  },
+  {
+    "id": "mkp-016",
+    "title": "Warhol 'Marilyn Monroe' Signed Silkscreen Print",
+    "category": "Artwork",
+    "condition": "Excellent",
+    "price": 47000,
+    "seller": "ModernArtDealer",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ModernArtDealer",
+    "listedAt": "2025-07-01T12:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=800&q=80",
+      "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=800&q=80"
+    ],
+    "description": "Original Andy Warhol Marilyn silkscreen print from the 1967 portfolio. Hand-signed in pencil on the reverse. From a numbered edition of 250. Authenticated by the Andy Warhol Foundation. Framed.",
+    "tags": ["warhol", "marilyn", "pop art", "silkscreen", "1967", "signed"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-017",
+    "title": "1903 Wright Flyer Model Kit (1:12 Scale, Mahogany)",
+    "category": "Toys",
+    "condition": "Mint",
+    "price": 380,
+    "seller": "ModelCraftStudio",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ModelCraftStudio",
+    "listedAt": "2025-07-25T14:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=800&q=80",
+      "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=800&q=80"
+    ],
+    "description": "Hand-crafted 1:12 scale replica of the Wright Brothers' Flyer, built from select mahogany and spruce. Includes muslin wing fabric, original-spec wiring, and documentation. Museum display quality.",
+    "tags": ["wright flyer", "model", "aviation", "1903", "mahogany", "handcrafted"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-018",
+    "title": "1931 Penny Black Plate 1 Stamp (Mint OG)",
+    "category": "Stamps",
+    "condition": "Good",
+    "price": 7500,
+    "seller": "GlobalPhilatelist",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=GlobalPhilatelist",
+    "listedAt": "2025-07-10T09:30:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1614851099511-773084f6911d?w=800&q=80",
+      "https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=800&q=80"
+    ],
+    "description": "An 1840 Penny Black, the world's first postage stamp, Plate 1 example with large margins and partial original gum. Black Maltese cross cancellation, four clear margins. Accompanied by expert certificate.",
+    "tags": ["penny black", "1840", "first stamp", "queen victoria", "great britain"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-019",
+    "title": "Optimus Prime G1 Original 1984 (Complete, Boxed)",
+    "category": "Action Figures",
+    "condition": "Near Mint",
+    "price": 6800,
+    "seller": "VintageToyMaster",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=VintageToyMaster",
+    "listedAt": "2025-07-14T11:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?w=800&q=80",
+      "https://images.unsplash.com/photo-1603201667141-5a2d4c673a86?w=800&q=80"
+    ],
+    "description": "1984 Hasbro Transformers Generation 1 Optimus Prime. Complete with all accessories including trailer, Roller, Autobot Headquarters playset components, and instruction booklet. Original box with minor shelf wear.",
+    "tags": ["transformers", "optimus prime", "g1", "hasbro", "1984", "complete", "boxed"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-020",
+    "title": "2009 Bowman Chrome Mike Trout Auto RC PSA 10",
+    "category": "Sports Cards",
+    "condition": "Mint",
+    "price": 45000,
+    "seller": "CardKing42",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CardKing42",
+    "listedAt": "2025-07-26T10:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1578269174936-2709b6aeb913?w=800&q=80",
+      "https://images.unsplash.com/photo-1587692085574-b1e1b42c1046?w=800&q=80"
+    ],
+    "description": "The most important modern baseball card: 2009 Bowman Chrome Draft Mike Trout Autograph Rookie #BDPP89 graded PSA 10 Gem Mint. Blue Refractor variant, perfect auto. The benchmark card for modern collecting.",
+    "tags": ["mike trout", "baseball", "bowman chrome", "autograph", "rookie", "2009"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-021",
+    "title": "Atari 2600 Space Invaders (1980, CIB)",
+    "category": "Vintage Games",
+    "condition": "Good",
+    "price": 125,
+    "seller": "GameTimeAntiques",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=GameTimeAntiques",
+    "listedAt": "2025-08-02T09:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1580234811497-9df7fd2f357e?w=800&q=80",
+      "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80"
+    ],
+    "description": "Complete in Box (CIB) Atari 2600 Space Invaders from 1980. Includes original cartridge, manual, and box. Cart label in excellent condition, box shows standard shelf wear. Tested and working.",
+    "tags": ["atari", "space invaders", "1980", "retro gaming", "cib", "complete"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-022",
+    "title": "Ichiro Suzuki 2001 Topps Finest Auto RC PSA 9",
+    "category": "Sports Cards",
+    "condition": "Near Mint",
+    "price": 3800,
+    "seller": "CardKing42",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CardKing42",
+    "listedAt": "2025-07-17T14:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=800&q=80",
+      "https://images.unsplash.com/photo-1609710228159-0fa9bd7c0827?w=800&q=80"
+    ],
+    "description": "Ichiro Suzuki's most coveted rookie autograph. 2001 Topps Finest Autographed Rookie Card #TR19 graded PSA 9 Mint. Crisp on-card signature, Finest Chrome technology, beautiful refractor finish.",
+    "tags": ["ichiro", "baseball", "topps finest", "autograph", "rookie", "2001"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-023",
+    "title": "X-Men #1 (1963) CGC 8.0 First X-Men",
+    "category": "Comics",
+    "condition": "Near Mint",
+    "price": 18500,
+    "seller": "ComicVault",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ComicVault",
+    "listedAt": "2025-07-07T11:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1608889175123-8ee362288555?w=800&q=80",
+      "https://images.unsplash.com/photo-1596727147705-61a532a659bd?w=800&q=80"
+    ],
+    "description": "First appearance of the X-Men team: Cyclops, Marvel Girl, Beast, Iceman, and Angel vs. Magneto. CGC graded 8.0 VF with White pages. Jack Kirby cover art at its finest. A foundational Marvel key issue.",
+    "tags": ["x-men", "marvel", "1963", "first issue", "kirby", "key issue", "cgc"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-024",
+    "title": "Ancient Roman Silver Denarius - Julius Caesar 44 BC",
+    "category": "Coins",
+    "condition": "Fair",
+    "price": 4200,
+    "seller": "AncientCoinHouse",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=AncientCoinHouse",
+    "listedAt": "2025-07-19T10:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?w=800&q=80",
+      "https://images.unsplash.com/photo-1617792009551-92b0c30c38a8?w=800&q=80"
+    ],
+    "description": "Authentic Roman silver Denarius struck under Julius Caesar circa 44 BC. Obverse portrait of Caesar with DICT PERPETVO inscription. Clear detail with beautiful olive-green patina. Certified authentic.",
+    "tags": ["roman", "denarius", "julius caesar", "ancient coin", "44 bc", "silver"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-025",
+    "title": "Pink Floyd 'Dark Side of the Moon' UK First Press",
+    "category": "Vinyl Records",
+    "condition": "Near Mint",
+    "price": 2200,
+    "seller": "VinylVault",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=VinylVault",
+    "listedAt": "2025-07-23T15:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=800&q=80",
+      "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=800&q=80"
+    ],
+    "description": "UK first pressing of Pink Floyd's Dark Side of the Moon on Harvest SHVL 804. Complete with both posters and stickers. Solid Triangle matrix, no EMI logo. Records grade NM, original inner sleeves.",
+    "tags": ["pink floyd", "dark side of the moon", "1973", "harvest records", "prog rock"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-026",
+    "title": "MEGO Batman 1972 Original Figure (MIB)",
+    "category": "Action Figures",
+    "condition": "Excellent",
+    "price": 1400,
+    "seller": "VintageToyMaster",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=VintageToyMaster",
+    "listedAt": "2025-07-27T10:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=800&q=80",
+      "https://images.unsplash.com/photo-1608889175123-8ee362288555?w=800&q=80"
+    ],
+    "description": "1972 Mego World's Greatest Superheroes Batman figure in near-original box (MIB). Type 1 body with original costume, cape, batarang, and utility belt. Box displays 8/10 condition with intact window.",
+    "tags": ["batman", "mego", "1972", "dc comics", "mib", "world's greatest superheroes"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-027",
+    "title": "Banksy 'Girl with Balloon' Signed Print #87/150",
+    "category": "Artwork",
+    "condition": "Mint",
+    "price": 95000,
+    "seller": "ModernArtDealer",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ModernArtDealer",
+    "listedAt": "2025-06-20T09:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800&q=80",
+      "https://images.unsplash.com/photo-1547826039-bde1e0aa8a04?w=800&q=80"
+    ],
+    "description": "Rare signed and numbered Banksy screen print of 'Girl with Balloon' #87/150 from the Santa's Ghetto show. Authenticated with Pest Control certificate. Unframed, mint condition with no foxing.",
+    "tags": ["banksy", "girl with balloon", "street art", "print", "signed", "numbered"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-028",
+    "title": "Rubik's Cube 1980 First Production Run (Ideal Toy)",
+    "category": "Vintage Games",
+    "condition": "Good",
+    "price": 320,
+    "seller": "GameTimeAntiques",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=GameTimeAntiques",
+    "listedAt": "2025-08-01T11:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1577702017072-f09a57d5e0f5?w=800&q=80",
+      "https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?w=800&q=80"
+    ],
+    "description": "Original Ideal Toy Corporation Rubik's Cube from the 1980 first Western production run. Stickers intact, mechanism smooth but shows typical use. Original box present. A genuine piece of puzzle history.",
+    "tags": ["rubiks cube", "ideal toy", "1980", "puzzle", "vintage", "complete"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-029",
+    "title": "Inverted Jenny 1918 Airmail Stamp (Used)",
+    "category": "Stamps",
+    "condition": "Good",
+    "price": 950000,
+    "seller": "GlobalPhilatelist",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=GlobalPhilatelist",
+    "listedAt": "2025-05-01T09:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?w=800&q=80",
+      "https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=800&q=80"
+    ],
+    "description": "One of the most famous U.S. stamps ever. The 1918 24-cent airmail stamp showing the Curtiss JN-4 airplane printed upside down. Used single with large margins, authenticated by PF certificate.",
+    "tags": ["inverted jenny", "1918", "airmail", "error stamp", "us stamps", "curtiss jenny"],
+    "isFeatured": true
+  },
+  {
+    "id": "mkp-030",
+    "title": "Kobe Bryant 1996 Topps Chrome RC PSA 10",
+    "category": "Sports Cards",
+    "condition": "Mint",
+    "price": 22000,
+    "seller": "CardKing42",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CardKing42",
+    "listedAt": "2025-07-31T10:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?w=800&q=80",
+      "https://images.unsplash.com/photo-1546519638405-a2eeac0ad23d?w=800&q=80"
+    ],
+    "description": "1996-97 Topps Chrome Kobe Bryant Rookie Card #138 graded PSA 10 Gem Mint. One of the most iconic basketball rookie cards ever produced. Perfect centering, flawless Chrome surface, razor-sharp corners.",
+    "tags": ["kobe", "basketball", "topps chrome", "rookie", "1996", "nba", "lakers"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-031",
+    "title": "Nightmare Before Christmas Jack Skellington NECA Figure",
+    "category": "Toys",
+    "condition": "Mint",
+    "price": 189,
+    "seller": "ModelCraftStudio",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ModelCraftStudio",
+    "listedAt": "2025-08-03T10:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "https://images.unsplash.com/photo-1541561014021-5ae14e68a130?w=800&q=80"
+    ],
+    "description": "NECA limited edition Jack Skellington 7-inch articulated action figure with 25+ points of articulation. Hand-painted, fabric suit, removable head accessories. Limited run of 5000 globally. NIB.",
+    "tags": ["nightmare before christmas", "jack skellington", "neca", "limited edition", "disney"],
+    "isFeatured": false
+  },
+  {
+    "id": "mkp-032",
+    "title": "The Amazing Spider-Man #300 CGC 9.8 (1st Venom)",
+    "category": "Comics",
+    "condition": "Mint",
+    "price": 3800,
+    "seller": "ComicVault",
+    "sellerAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ComicVault",
+    "listedAt": "2025-07-29T11:00:00Z",
+    "images": [
+      "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=800&q=80",
+      "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?w=800&q=80"
+    ],
+    "description": "First full appearance of Venom in CGC 9.8 White Pages. Todd McFarlane's iconic run, the most sought-after modern key issue. Census pop of under 50 in this grade. Investment-grade specimen.",
+    "tags": ["venom", "spider-man", "amazing spider-man", "marvel", "1988", "key issue", "cgc"],
+    "isFeatured": false
+  }
+]
